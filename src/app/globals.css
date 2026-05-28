@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 30 27% 98%;
+  --foreground: 180 2% 11%;
+  --border: 180 3% 89%;
+  --input: 180 3% 78%;
+  --ring: 40 50% 56%;
+}
+
+.dark {
+  --background: 0 0% 10%;
+  --foreground: 30 24% 94%;
+  --border: 0 0% 24%;
+  --input: 0 0% 30%;
+  --ring: 40 50% 56%;
+}
+
+* {
+  border-color: hsl(var(--border));
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #fbf9f8;
+  color: #1b1c1c;
+  font-family: var(--font-montserrat), sans-serif;
+}
+
+.dark body {
+  background: #1a1a1a;
+  color: #f4f1ed;
+}
+
+::selection {
+  background: #c5a059;
+  color: #fff;
+}
+
+.text-label-caps {
+  letter-spacing: 0.15em;
+}
+
+.gallery-mask {
+  mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 4px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #c5a059;
+}
+
+.premium-input {
+  @apply w-full border-0 border-b border-outline-variant/30 bg-transparent px-0 py-2 text-sm outline-none transition-colors placeholder:text-outline-variant/60 focus:border-metallic-gold focus:ring-0;
+}
